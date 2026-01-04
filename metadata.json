@@ -1,0 +1,7 @@
+{
+  "name": "arcontrol moda editions",
+  "description": "Sistema integral de punto de venta y administración para boutiques y zapaterías con inteligencia artificial.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
